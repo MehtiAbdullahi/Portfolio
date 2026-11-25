@@ -4,7 +4,7 @@ import { supabase } from "../../lib/supabase";
 export const getProjects = createAsyncThunk(
   "get/getProjects",
   async (_, { rejectWithValue }) => {
-    const { data, error } = await supabase.from("projects").select("*");
+    const { data, error } = await supabase.from("pw_portfolios").select("*");
 
     if (error) {
       return rejectWithValue(error.message);

@@ -34,6 +34,9 @@ export const signUp = createAsyncThunk(
       {
         email,
         password,
+        options: {
+          data: { username },
+        },
       },
     );
 
@@ -41,19 +44,19 @@ export const signUp = createAsyncThunk(
       return rejectWithValue(signUpError.message);
     }
 
-    const { data: usersData, error: usersError } = await supabase
-      .from("users")
-      .insert({
-        id: signUpData.user.id,
-        username,
-        email,
-      });
+    // const { data: usersData, error: usersError } = await supabase
+    //   .from("profiles")
+    //   .insert({
+    //     id: signUpData.user.id,
+    //     username,
+    //     email,
+    //   });
 
-    if (usersError) {
-      return rejectWithValue(usersError.message);
-    }
+    // if (usersError) {
+    //   return rejectWithValue(usersError.message);
+    // }
 
-    return usersData;
+    return signUpData;
   },
 );
 
@@ -119,8 +122,8 @@ const authSlice = createSlice({
       })
       .addCase(logout.fulfilled, (state) => {
         state.loading = false;
-        state.session = null
-        state.user = null
+        state.session = null;
+        state.user = null;
       })
       .addCase(logout.rejected, (state, action) => {
         state.loading = false;

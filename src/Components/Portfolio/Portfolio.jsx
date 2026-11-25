@@ -30,7 +30,7 @@ function Portfolio() {
 
   const projectsWithImage = projects.map((project) => ({
     ...project,
-    image: supabase.storage.from("project-images").getPublicUrl(project.image)
+    image: supabase.storage.from("pw-project-images").getPublicUrl(project.image)
       .data.publicUrl,
   }));
 
