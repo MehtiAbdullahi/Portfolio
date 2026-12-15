@@ -244,6 +244,7 @@
   border-top: 1px dashed rgba(245, 184, 65, 0.18);
   margin-top: 2px;
   padding-top: 8px;
+  white-space: pre-line;
 }
 
 @media (max-width: 480px) {
