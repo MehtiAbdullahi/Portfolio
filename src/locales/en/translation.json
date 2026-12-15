@@ -22,7 +22,7 @@
   "aboutMe": {
     "title": "About Me",
     "caption": "Web Designer & Front-End Developer",
-    "description": "I'm Mehdi, a front-end developer who found his path by actually building things.\n\nI didn't take the usual route. At some point I realized traditional education wasn't going to get me where I wanted to go, so I decided to teach myself — taking courses, reading documentation, and figuring out how things really work by building them, project after project.\n\nChoosing front-end wasn't random either. I was looking for a skill backed by real opportunity, both for landing a job and for freelance work, and web development fit that perfectly. Somewhere along the way, something that started as a practical decision turned into something I genuinely care about: taking an idea and making it real on the screen, down to the smallest detail.\n\nThis very site is one example — built by hand and refined many times over. Right now I'm also working on something more complex: an admin dashboard that isn't finished yet, but it's exactly the kind of project I take seriously — real architecture, real state management, not just a simple demo.\n\nI won't pretend my experience is more than it is. But I put in the time every day, I care about the details, and I'm looking for a place where that effort can actually lead somewhere.",
+    "description": "I'm Mehdi, a front-end developer who found his path through building, experimenting, and solving problems.\n\nI didn't follow the traditional route. I eventually decided to take responsibility for my own education, learning through courses, documentation, experimentation, and building real projects. What started as a practical career choice gradually became something I genuinely enjoy: turning ideas into polished, functional experiences on the web.\n\nThis portfolio is one example of that journey. I built it from scratch and continue to expand its features, refine its design, and improve its overall quality. I believe a project is never truly finished when it's first released; there's always room to make it better.\n\nAlongside developing my projects, I regularly revisit existing code, fix issues, improve performance, and explore new ways to make things better. I'm also committed to continuously learning and deepening my understanding of the technologies and concepts I work with.\n\nFor me, good front-end development goes beyond making things work. I strive to write clean, maintainable code, build fast and efficient applications, and create visually appealing interfaces without compromising the user experience.\n\nI'm always looking for new challenges and opportunities to grow. I enjoy stepping outside my comfort zone, learning from difficult problems, and pushing myself to become better with every project. I don't like standing still, and I believe there's always something new to learn and improve.",
     "hireMe": "Hire Me",
     "imageAlt": "About Me",
     "loginBtn": "Log In / Sign Up"
@@ -89,31 +89,31 @@
   },
   "services": {
     "title": "Services",
-    "caption": "Professional web design and front-end development services tailored to your needs.",
+    "caption": "Building modern, responsive, and user-friendly interfaces tailored to your project needs.",
     "items": {
       "webDevelopment": {
-        "title": "Website Design & Development",
-        "description": "Building websites from scratch, with a focus on solid structure, a modern look, and an experience that works equally well on mobile, tablet, and desktop."
+        "title": "Website Development",
+        "description": "Building modern, responsive websites with a solid structure and a consistent user experience across devices."
       },
       "frontend": {
-        "title": "Design-to-Code Implementation",
-        "description": "Turning design files (e.g. Figma) into real, functional pages, with pixel-perfect attention to detail across every screen size."
+        "title": "Figma to Code",
+        "description": "Turning Figma designs into accurate, responsive interfaces while preserving design details across screen sizes."
       },
       "pageDesign": {
         "title": "React & Next.js Development",
-        "description": "Building interactive user interfaces with React, keeping the code organized and scalable — not just something that works for now."
+        "description": "Building dynamic, interactive user interfaces with clean, maintainable, and scalable code."
       },
       "reactNext": {
         "title": "State Management with Redux",
-        "description": "Managing application state for apps where a simple useState isn't enough, keeping data in sync across every part of the UI."
+        "description": "Managing application data and state consistently across complex user interfaces."
       },
       "bugFixing": {
-        "title": "Bug Fixing",
-        "description": "Finding and fixing front-end issues — a button that isn't behaving, a layout that breaks at a certain screen size, or anything that just isn't working the way it should."
+        "title": "Bug Fixing & UI Improvements",
+        "description": "Identifying and fixing functional and visual issues to deliver a smoother, more reliable user experience."
       },
       "fullProject": {
-        "title": "Support for Larger Projects",
-        "description": "If a project needs more than just front-end work, I handle the front-end myself and bring in the right people for the rest (like back-end or SEO) so we can work together smoothly."
+        "title": "Collaboration on Larger Projects",
+        "description": "Handling the front-end development while coordinating with specialists in other areas to move projects forward."
       }
     }
   },

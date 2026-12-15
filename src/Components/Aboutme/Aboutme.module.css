@@ -22,18 +22,16 @@
   justify-content: end;
   align-items: center;
   flex-direction: column;
-  flex-basis: 40%;
-  overflow-x: hidden;
+  flex-basis: 45%;
 }
 
 .aboutMeCaption {
+  font-size: 1.8rem;
   line-height: 2;
+  font-weight: 300;
+  letter-spacing: 0.01em;
   color: var(--color-959595);
-  font-size: 1.9rem;
-  font-weight: 100;
-  letter-spacing: 0.3rem;
-  width: 100%;
-  max-width: 50rem;
+  max-width: 900px;
 }
 
 [dir="ltr"] .aboutMeCaption {
@@ -153,9 +151,6 @@
 }
 
 @media (max-width: 992px) {
-}
-
-@media (max-width: 768px) {
   .aboutMeWrapper {
     flex-direction: column-reverse;
   }
@@ -163,6 +158,9 @@
     margin-bottom: 2rem;
     justify-content: center;
   }
+}
+
+@media (max-width: 768px) {
   .aboutMeBtn {
     width: 100%;
     text-align: center;
