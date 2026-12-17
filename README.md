@@ -2,6 +2,8 @@
 
 My personal portfolio website, showcasing my services, skills and projects. Built with React, Vite and Supabase.
 
+> 🚧 This project is under active development. More features are coming soon.
+
 🔗 **[Live Demo](https://mehtiabdullahi.github.io/Portfolio/)**
 
 [Portfolio](./public/image/readme/Portfolio.png)
