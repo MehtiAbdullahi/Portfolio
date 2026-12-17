@@ -6,7 +6,7 @@ My personal portfolio website, showcasing my services, skills and projects. Buil
 
 🔗 **[Live Demo](https://mehtiabdullahi.github.io/Portfolio/)**
 
-[Portfolio](./public/image/readme/Portfolio.png)
+![Portfolio](./public/image/readme/Portfolio.png)
 
 ## ✨ Features
 
