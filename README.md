@@ -1,16 +1,54 @@
-# React + Vite
+# 👨‍💻 TheMehti — Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+My personal portfolio website, showcasing my services, skills and projects. Built with React, Vite and Supabase.
 
-Currently, two official plugins are available:
+🔗 **[Live Demo](https://mehtiabdullahi.github.io/Portfolio/)**
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+[Portfolio](./public/image/readme/Portfolio.png)
 
-## React Compiler
+## ✨ Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Bilingual:** English and Persian, with RTL support
+- **Authentication:** Sign up and log in with Supabase Auth
+- **Projects:** Portfolio items loaded from a Supabase database
+- **Animated UI:** Animated background, typing effects and smooth transitions
+- **Help widget:** Quick answers to common questions
+- **Hire Me page:** A dedicated page for work requests
+- **Resume:** Download my resume as a PDF
 
-## Expanding the ESLint configuration
+> This project is still in progress. More features are coming soon.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Tech Stack
+
+| Area      | Tools                        |
+| --------- | ---------------------------- |
+| Core      | React 19, Vite, React Router |
+| State     | Redux Toolkit                |
+| Backend   | Supabase (Auth, Database)    |
+| Animation | Framer Motion, TypeIt, OGL   |
+| i18n      | i18next                      |
+
+## 🚀 Getting Started
+
+You need Node.js 20.19+ and a [Supabase](https://supabase.com) project with a `pw_portfolios` table.
+
+```bash
+git clone https://github.com/MehtiAbdullahi/Portfolio.git
+cd Portfolio
+npm install
+```
+
+Create a `.env` file in the project root:
+
+```env
+VITE_SUPABASE_URL=your-project-url
+VITE_SUPABASE_ANON_KEY=your-anon-key
+```
+
+```bash
+npm run dev
+```
+
+## 📬 Contact
+
+**Mehti Abdullahi** — [@MehtiAbdullahi](https://github.com/MehtiAbdullahi)
