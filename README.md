@@ -18,7 +18,6 @@ My personal portfolio website, showcasing my services, skills and projects. Buil
 - **Hire Me page:** A dedicated page for work requests
 - **Resume:** Download my resume as a PDF
 
-> This project is still in progress. More features are coming soon.
 
 ## 🛠️ Tech Stack
 
